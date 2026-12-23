@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turbo Tides Kart Club — Coral Cove Circuit</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin:0; padding:0; height:100%; background:#0b2a3a; overflow:hidden; }
+  body { display:flex; align-items:center; justify-content:center;
+         font-family:'Trebuchet MS', Verdana, system-ui, sans-serif; }
+  #stage { position:relative; }
+  canvas { display:block; border-radius:8px; box-shadow:0 24px 80px rgba(0,0,0,.8),0 0 0 1px #134a5e;
+           background:#57b8a2; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="1280" height="720"
+  aria-label="Turbo Tides Kart Club: a top-down kart racer against seven rival drivers over three laps"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
